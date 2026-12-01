@@ -28,7 +28,7 @@
 
 <br>
 
-Backend developer (**Java 17 · Spring Boot · PostgreSQL**) and 7th-semester Information Systems Engineering student at Universidad Central del Ecuador. I build and deploy full-stack web systems for real businesses: I built and maintain one in production (a public product catalog, a custom CMS and an internal ERP). I'm comfortable with Spring Security, Thymeleaf, Docker, Render and Cloudinary, and I'm strong at relational modeling: I've fixed several badly designed database schemas for classmates. I write clean code with Conventional Commits and document my projects thoroughly.
+Backend developer (**Java 17 · Spring Boot · PostgreSQL**) and 7th-semester Information Systems Engineering student at Universidad Central del Ecuador. I build and deploy full-stack web systems for real businesses: I built and maintain one in production (a public product catalog, a custom CMS and an internal ERP). I've also built a rental and sales management system (currently in beta) with an LLM-powered assistant. I'm comfortable with Spring Security, Thymeleaf, Docker, Render and Cloudinary, and I'm strong at relational modeling: I've fixed several badly designed database schemas for classmates. I write clean code with Conventional Commits and document my projects thoroughly.
 
 English level: B1, actively improving. Open to local and remote junior roles, internships and freelance work.
 
@@ -122,27 +122,32 @@ Una sola aplicación Spring Boot que reúne dos sistemas para un almacén real d
 > [!NOTE]
 > El código es privado porque pertenece a un negocio real. Con gusto lo muestro y lo explico en una entrevista técnica.
 
-### 🎭 Tradiciones: seguimiento de alquileres y finanzas
+### 🎭 Tradiciones: gestión de alquileres, ventas y caja
 
-Sistema para que el propietario de un negocio de alquiler de trajes y ropa no pierda el seguimiento de sus alquileres ni de sus finanzas, con cierres de caja diarios.
+Sistema para un local que alquila y vende prendas de vestir (trajes formales, vestidos de gala y ropa folclórica), pensado para que el propietario no pierda el seguimiento de sus alquileres ni de sus finanzas.
+
+- **Operación:** inventario, clientes con validación de cédula ecuatoriana, alquileres con abonos y recargos, y ventas con descuentos
+- **Finanzas:** gastos diarios, cierre de caja y reportes con gráficos
+- **Seguridad:** roles, contraseñas con BCrypt y bloqueo temporal tras intentos fallidos de inicio de sesión
+- **Asistente con IA:** un chat que recomienda prendas del inventario real según el evento del cliente (LLM vía Groq)
+- **Página pública:** catálogo con precios y contacto por WhatsApp
+
+`Java 17` `Spring Boot` `Spring Security` `PostgreSQL` `Thymeleaf` `Chart.js` `Docker`
 
 > [!NOTE]
-> Está en **fase de pruebas**: el propietario lo está probando mientras yo afino los últimos detalles, así que todavía no está en producción.
+> Está en **beta**, todavía no en producción. El código es privado; escríbeme y te muestro cómo funciona.
 
-`Java` `Spring Boot` `PostgreSQL` `Thymeleaf` `Render`
+### 🎓 ConectaUCE (empezando)
 
-🔗 [Ver la versión de pruebas](https://local-tradiciones.onrender.com) · abre directo en el login: escríbeme y te comparto un acceso de demostración.
+Red social universitaria para la comunidad de la Universidad Central del Ecuador, proyecto de Arquitectura de Software. Está planteada como un monolito modular con una sola API REST para web, móvil y escritorio. Por ahora tiene la **estructura inicial**: la autenticación institucional, el muro, los foros y el marketplace están por implementarse.
+
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `React` `TypeScript` `React Native` `Tauri`
+
+🔗 [Ver el repositorio](https://github.com/LeninGOD14/conecta-uce)
 
 ### 🧭 Pardos Systems (en camino)
 
-Es la marca con la que quiero ofrecer soluciones de software y **digitalizar negocios**. Por ahora trabajo solo y todavía no tiene sitio web; cuando lo arme, ahí vas a ver los negocios con los que he trabajado y sus proyectos. Mientras tanto, los dos de arriba son mi portafolio.
-
-<!-- Opcional: sube capturas de pantalla a una carpeta /assets del repo y descomenta esto
-<p align="center">
-  <img src="assets/el-mueble.png" width="48%" alt="Almacenes El Mueble" />
-  <img src="assets/tradiciones.png" width="48%" alt="Tradiciones" />
-</p>
--->
+Es la marca con la que quiero ofrecer soluciones de software y **digitalizar negocios**. Por ahora trabajo solo y todavía no tiene sitio web; cuando lo arme, ahí vas a ver los negocios con los que he trabajado y sus proyectos. Mientras tanto, los proyectos de arriba son mi portafolio.
 
 ---
 
