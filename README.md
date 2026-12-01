@@ -10,6 +10,7 @@
 
 <a href="mailto:leninlul10@gmail.com"><img src="https://img.shields.io/badge/Email-leninlul10%40gmail.com-27F2A4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 <a href="https://wa.me/593990954419"><img src="https://img.shields.io/badge/WhatsApp-Escr%C3%ADbeme-27F2A4?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1117" alt="WhatsApp" /></a>
+<a href="https://pardos-systems.pages.dev"><img src="https://img.shields.io/badge/Pardos%20Systems-Ver%20sitio-27F2A4?style=for-the-badge&logo=cloudflarepages&logoColor=white&labelColor=0d1117" alt="Sitio de Pardos Systems" /></a>
 
 <img src="https://img.shields.io/badge/Cayambe-Ecuador-27F2A4?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117" alt="Ubicación" />
 <img src="https://img.shields.io/badge/Ingenier%C3%ADa%20en%20Sistemas-7.%C2%BA%20semestre-27F2A4?style=flat-square&labelColor=0d1117" alt="Estudiante de Ingeniería en Sistemas, 7.º semestre" />
@@ -30,9 +31,11 @@
 
 Backend developer (**Java 17 · Spring Boot · PostgreSQL**) and 7th-semester Information Systems Engineering student at Universidad Central del Ecuador. I build and deploy full-stack web systems for real businesses: I built and maintain one in production (a public product catalog, a custom CMS and an internal ERP). I've also built a rental and sales management system (currently in beta) with an LLM-powered assistant. I'm comfortable with Spring Security, Thymeleaf, Docker, Render and Cloudinary, and I'm strong at relational modeling: I've fixed several badly designed database schemas for classmates. I write clean code with Conventional Commits and document my projects thoroughly.
 
+I also run **Pardos Systems**, my own brand to digitalize small businesses in Ecuador with websites, management systems and an AI assistant. Its site is live: [pardos-systems.pages.dev](https://pardos-systems.pages.dev).
+
 English level: B1, actively improving. Open to local and remote junior roles, internships and freelance work.
 
-📫 leninlul10@gmail.com · [WhatsApp](https://wa.me/593990954419)
+📫 leninlul10@gmail.com · [WhatsApp](https://wa.me/593990954419) · [Pardos Systems](https://pardos-systems.pages.dev)
 
 </details>
 
@@ -145,9 +148,26 @@ Red social universitaria para la comunidad de la Universidad Central del Ecuador
 
 🔗 [Ver el repositorio](https://github.com/LeninGOD14/conecta-uce)
 
-### 🧭 Pardos Systems (en camino)
+### 🧭 Pardos Systems: mi marca para digitalizar negocios
 
-Es la marca con la que quiero ofrecer soluciones de software y **digitalizar negocios**. Por ahora trabajo solo y todavía no tiene sitio web; cuando lo arme, ahí vas a ver los negocios con los que he trabajado y sus proyectos. Mientras tanto, los proyectos de arriba son mi portafolio.
+> **Tu negocio, ordenado y en línea.**
+
+Es la marca con la que ofrezco soluciones de software a negocios de Ecuador. Trabajo solo, hablo directo con cada cliente y me encargo de todo, del diseño al despliegue y al soporte.
+
+**Qué ofrezco**
+- **Presencia:** sitio web con catálogo, cotización por WhatsApp y panel para editar el contenido sin tocar código
+- **Gestión:** sistema interno con inventario, ventas, caja, reportes y usuarios con roles
+- **Asistente:** chat con IA que responde con el inventario real del negocio
+- **Soporte mensual:** hosting, respaldos y mejoras continuas
+
+**El sitio** presenta los servicios y los casos reales (Almacenes El Mueble y Tradiciones). Es estático y se publica solo en cada cambio a `main`.
+
+`Astro` `Cloudflare Pages` `GitHub Actions` `SEO técnico`
+
+🔗 [Ver el sitio de Pardos Systems](https://pardos-systems.pages.dev)
+
+> [!NOTE]
+> El código del sitio es privado por ahora. La dirección actual es provisional, hasta que tenga dominio propio.
 
 ---
 
@@ -164,6 +184,9 @@ Es la marca con la que quiero ofrecer soluciones de software y **digitalizar neg
 ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **También he practicado:** Python · R · Dart / Flutter · MySQL
 
@@ -189,6 +212,7 @@ Es la marca con la que quiero ofrecer soluciones de software y **digitalizar neg
 
 - ✉️ [leninlul10@gmail.com](mailto:leninlul10@gmail.com)
 - 💬 [WhatsApp](https://wa.me/593990954419)
+- 🧭 [Pardos Systems](https://pardos-systems.pages.dev), mi marca para digitalizar negocios
 
 <div align="center">
 
