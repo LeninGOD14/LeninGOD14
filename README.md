@@ -41,7 +41,7 @@ English level: B1, actively improving. Open to local and remote junior roles, in
 
 ---
 
-## 👋 Sobre mí
+## 🙋 Sobre mí
 
 Me gusta hacer software porque me parece **interesante** y, sobre todo, **gratificante**: no hay nada como ver que un negocio pasa a trabajar de forma más eficiente gracias a algo que construí. Por eso lo mío es **modernizar negocios**: entender cómo trabajan hoy, qué los frena, y convertirlo en un sistema que funcione en producción, no solo en mi computador.
 
@@ -103,6 +103,13 @@ Clean Code, Conventional Commits y READMEs técnicos completos: arquitectura, mo
 
 ## 🚀 Proyectos
 
+| Proyecto | Qué es | Estado | Enlace |
+|---|---|---|---|
+| 🏢 **Almacenes El Mueble** | Catálogo web + CMS + ERP interno | 🟢 En producción | [almaceneselmueble.com](https://almaceneselmueble.com) |
+| 🎭 **Tradiciones** | Alquileres, ventas y caja, con asistente de IA | 🟡 En beta | Código privado |
+| 🧭 **Pardos Systems** | Sitio de mi marca para digitalizar negocios | 🟢 En línea | [pardos-systems.pages.dev](https://pardos-systems.pages.dev) |
+| 🎓 **ConectaUCE** | Red social universitaria (proyecto de clase) | 🔵 Empezando | [Repositorio](https://github.com/LeninGOD14/conecta-uce) |
+
 ### 🏢 Almacenes El Mueble: sitio web con catálogo + ERP interno
 
 Una sola aplicación Spring Boot que reúne dos sistemas para un almacén real de Cayambe.
@@ -160,14 +167,25 @@ Es la marca con la que ofrezco soluciones de software a negocios de Ecuador. Tra
 - **Asistente:** chat con IA que responde con el inventario real del negocio
 - **Soporte mensual:** hosting, respaldos y mejoras continuas
 
-**El sitio** presenta los servicios y los casos reales (Almacenes El Mueble y Tradiciones). Es estático y se publica solo en cada cambio a `main`.
+**El sitio** presenta los servicios y los casos reales (Almacenes El Mueble y Tradiciones). Es estático, rápido y accesible (respeta el modo de movimiento reducido), con datos estructurados para Google e imagen para compartir en redes. Cada cambio a `main` pasa por revisión de tipos y compilación antes de publicarse solo.
 
-`Astro` `Cloudflare Pages` `GitHub Actions` `SEO técnico`
+`Astro` `TypeScript` `Cloudflare Pages` `GitHub Actions` `SEO técnico`
 
 🔗 [Ver el sitio de Pardos Systems](https://pardos-systems.pages.dev)
 
 > [!NOTE]
 > El código del sitio es privado por ahora. La dirección actual es provisional, hasta que tenga dominio propio.
+
+### 🧪 Proyectos de práctica
+
+Proyectos más pequeños con los que aprendí cada tecnología:
+
+| Repositorio | De qué trata | Tecnología |
+|---|---|---|
+| [ProWorkAnalytics](https://github.com/LeninGOD14/ProWorkAnalytics) | Las bases de Spring Boot | `Java` `Spring Boot` |
+| [Mi-Tienda](https://github.com/LeninGOD14/Mi-Tienda) | Un sistema para apoyar a tiendas y minimarkets | `Java` |
+| [tradiciones-mobile](https://github.com/LeninGOD14/tradiciones-mobile) | Las bases de Flutter | `Dart` `Flutter` |
+| [Epidemic_simulation](https://github.com/LeninGOD14/Epidemic_simulation) | Simulación de epidemias con el método de Euler (Métodos Numéricos) | `Python` |
 
 ---
 
